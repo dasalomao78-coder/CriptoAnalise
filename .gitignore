@@ -6,3 +6,5 @@ dist-ssr
 .env.local
 .vercel
 .DS_Store
+
+.vercel
